@@ -46,12 +46,6 @@ The skill asks for this once on first run and saves it locally. You won't need t
 Open Claude Code in your project directory and say:
 
 ```
-check my site's performance
-```
-
-or
-
-```
 /performance-fix https://your-site.com
 ```
 
