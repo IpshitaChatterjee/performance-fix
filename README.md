@@ -24,7 +24,7 @@ After applying the fixes it recommended:
 ## Install
 
 ```bash
-npx skills add ipshitac/performance-fix
+npx skills add IpshitaChatterjee/performance-fix
 ```
 
 Works with Claude Code, Cursor, Windsurf, and other agents that support the skills format.
